@@ -7,6 +7,7 @@ Colección de skills para agentes de IA en el formato abierto [Agent Skills](htt
 | Skill | Qué hace |
 | --- | --- |
 | [Tutor personal](skills/tutor-personal/SKILL.md) | Organiza el estudio en un plan con tiempos estimados y enseña paso a paso con ejemplos de cuándo funciona una idea y cuándo falla. Adapta la práctica a la teoría, los ejercicios de desarrollo y la programación. |
+| [Detalles de UI](skills/detalles-ui/SKILL.md) | Pule la composición, los iconos, los recortes y el texto responsive. Da criterios para elegir microinteracciones y transiciones del hero. |
 
 ## Instalación
 
